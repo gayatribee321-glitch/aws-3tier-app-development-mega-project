@@ -1,0 +1,5 @@
+# Copy this file:  cp terraform.tfvars.example terraform.tfvars
+# Then change the values below. terraform.tfvars is NOT uploaded to GitHub.
+
+key_name   = "my-keypair"      # name of your existing EC2 key pair
+my_ip_cidr = "203.0.113.10/32" # your public IP (search "what is my ip") + /32
